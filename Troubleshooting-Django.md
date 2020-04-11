@@ -1,4 +1,4 @@
-# Troubleshooting Django
+
 
 ## The included URLconf does not appear to have any patterns in it
 ```
@@ -10,3 +10,15 @@ If you see this error, it could also be because you're importing a non-existent 
 For example, Six (`from django.utils import six`) seems to have been deprecated but I was importing it from a module that was then imported into `views.py`. Without the module there were no errors.
 
 You might need to re-run `python manage.py runserver` to see the effect.
+
+## Unable to find zbar shared library
+> The zbar DLLs are included with the Windows Python wheels. On other operating systems, you will need to install the zbar shared library.
+> Mac OS X:
+> ```
+> brew install zbar
+> ```
+> Linux:
+> ```
+> sudo apt-get install libzbar0
+> ```
+> Source: https://pypi.org/project/pyzbar/
