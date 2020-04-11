@@ -1,7 +1,7 @@
 # Troubleshooting Django
 
 ## The included URLconf does not appear to have any patterns in it
-```sh
+```
 django.core.exceptions.ImproperlyConfigured: 
 The included URLconf 'mfa_mirror.urls' does not appear to have any patterns in it. 
 If you see valid patterns in the file then the issue is probably caused by a circular import.
