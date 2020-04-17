@@ -32,3 +32,7 @@ NGINX is running but Gunicorn/Django is complaining.
 NGINX is running but Gunicorn/Django is complaining. 
 
 - Could be because you didn't run `./manage.py migrate` after changing settings files
+
+## Gunicorn using wrong Python version
+- Try adding `--pythonpath "/home/ubuntu/no-mfa-please-2/venv/"` to Gunicorn option
+- Try activating virtual environment
