@@ -22,3 +22,13 @@ You might need to re-run `python manage.py runserver` to see the effect.
 > sudo apt-get install libzbar0
 > ```
 > Source: https://pypi.org/project/pyzbar/
+
+## Server Error 400
+NGINX is running but Gunicorn/Django is complaining. 
+
+- Could be because ALLOWED_HOSTS isn't set up properly. Don't include the protocol. Use list of strings that look like `.example.com` to allow subdomains
+
+## Server Error 500
+NGINX is running but Gunicorn/Django is complaining. 
+
+- Could be because you didn't run `./manage.py migrate` after changing settings files
