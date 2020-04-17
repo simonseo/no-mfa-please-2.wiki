@@ -36,3 +36,10 @@ NGINX is running but Gunicorn/Django is complaining.
 ## Gunicorn using wrong Python version
 - Try adding `--pythonpath "/home/ubuntu/no-mfa-please-2/venv/"` to Gunicorn option
 - Try activating virtual environment
+
+## NGINX alias or root not working/ Static files not serving
+- Check that you understand `STATIC_ROOT`, `STATICFILES_DIRS`, `STATIC_URL` settings and that they are properly configured.
+- Check that `django.contrib.staticfiles` is added to `INSTALLED_APPS`.
+- Check that you have run `./manage.py collecstatic`
+- Check that `BASE_DIR` points to the right location. It should be equal to where `manage.py` is.
+- Try using absolute path in NGINX configuration. Don't use `~` as shorthand for home.
