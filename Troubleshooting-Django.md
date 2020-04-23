@@ -37,6 +37,9 @@ NGINX is running but Gunicorn/Django is complaining.
 - Try adding `--pythonpath "/home/ubuntu/no-mfa-please-2/venv/"` to Gunicorn option
 - Try activating virtual environment
 
+## Gunicorn can't find SECRET_KEY
+- `.env` files are being read in by `manage.py`. This means while `manage.py` can read .env files, Gunicorn cannot (in our current setup). Provide the option `--env SECRET_KEY=somevalue` when running Gunicorn in development or set SECRET_KEY as an env variable some other way.
+
 ## NGINX alias or root not working/ Static files not serving
 - Check that you understand `STATIC_ROOT`, `STATICFILES_DIRS`, `STATIC_URL` settings and that they are properly configured.
 - Check that `django.contrib.staticfiles` is added to `INSTALLED_APPS`.
